@@ -5,3 +5,8 @@ coverage/
 .DS_Store
 *.env
 .env.local
+
+# Scrape output (local runs)
+*-raw.html
+flipkart-*.json
+myntra-*.json
